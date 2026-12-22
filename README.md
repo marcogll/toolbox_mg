@@ -17,6 +17,9 @@
 
 <h1 align="center">Toolbox Mg</h1>
 
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 <p align="center">
   Caja de herramientas para operaciones: generador de QR, conversor de video a audio y más.
 </p>
